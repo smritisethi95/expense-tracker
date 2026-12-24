@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "sahyadri-neft-credit",
+    "subject": "Sahyadri Bank transaction alert",
+    "body": "Sahyadri Bank A/c XX1234\nNEFT CREDIT: Rs. 1,23,456.07\nOn: 16/01/2026 09:30 IST\nFrom: Nimbus Demo Works\nRef: SYN-NEFT-03",
+    "receivedAt": "2026-03-01T10:00:00+05:30",
+    "from": "alerts@sahyadribank.example.com"
+  },
+  "expected": {
+    "amountPaise": 12345607,
+    "direction": "CREDIT",
+    "type": "NEFT",
+    "source": "Sahyadri Bank A/c XX1234",
+    "counterparty": "Nimbus Demo Works",
+    "occurredAt": "2026-01-16T09:30:00+05:30",
+    "reference": "SYN-NEFT-03",
+    "formatId": "sahyadri"
+  }
+}

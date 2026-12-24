@@ -1,0 +1,10 @@
+{
+  "email": {
+    "id": "sahyadri-otp",
+    "subject": "Sahyadri Bank OTP",
+    "body": "Your OTP for a CARD debit of ₹125.50 on Card XX4321 is [masked]. Do not share it.",
+    "receivedAt": "2026-03-01T10:00:00+05:30",
+    "from": "alerts@sahyadribank.example.com"
+  },
+  "expected": null
+}

@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "sahyadri-upi-debit",
+    "subject": "Sahyadri Bank transaction alert",
+    "body": "Sahyadri Bank A/c XX1234\nUPI DEBIT: ₹125.50\nOn: 28/02/2026 23:59 IST\nTo: cloudchai@example.com\nRef: SYN-UPI-01",
+    "receivedAt": "2026-03-01T10:00:00+05:30",
+    "from": "alerts@sahyadribank.example.com"
+  },
+  "expected": {
+    "amountPaise": 12550,
+    "direction": "DEBIT",
+    "type": "UPI",
+    "source": "Sahyadri Bank A/c XX1234",
+    "counterparty": "cloudchai@example.com",
+    "occurredAt": "2026-02-28T23:59:00+05:30",
+    "reference": "SYN-UPI-01",
+    "formatId": "sahyadri"
+  }
+}
