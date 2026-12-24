@@ -35,9 +35,7 @@ an Example Cafe debit assigns Dining and “Why this?” displays the matching r
 ### FR5 · Correct categories and add tags (MVP)
 Let users change a category, add tags and save a rule with “Apply to this merchant”.
 
-**Acceptance criterion** — After a user changes an Example Cafe debit to Dining,
-adds the tags “lunch” and “work” and selects “Apply to this merchant”, reopening
-the record shows both tags and a new Example Cafe debit receives Dining.
+**Acceptance criterion** — An Example Books debit is auto-categorised Other. The user changes it to Books, adds the tags 'reading' and 'gift', and selects 'Apply to this merchant'. Reopening the record shows Books and both tags; an older Example Books debit and a newly imported one both become Books.
 
 ### FR6 · Spending insights (MVP)
 Show spending by category, rank merchants by spending and compare the selected
@@ -58,6 +56,7 @@ June Dining debits and July spending in other categories.
 ### FR8 · Gmail sync (MVP on native only)
 Use only the `gmail.readonly` scope to import alerts from the last 90 days and
 deduplicate transactions across syncs.
+If the refresh token is rejected (invalid_grant), show 'Reconnect Gmail' and keep existing transactions.
 
 **Acceptance criterion** — With eligible alerts aged 1, 89 and 91 days, syncing
 twice on Android requests only Gmail read-only access and leaves exactly two
