@@ -1,0 +1,16 @@
+# Progress
+
+## Status
+- Day 2, last done P06, next P07
+
+## Open issues
+- none
+
+## Quota log
+| Date | Prompt | 5h % used | Weekly % left |
+|---|---|---|---|
+| 2026-12-24 | P01 | not recorded | not recorded |
+| 2026-12-24 | P03b | not recorded | not recorded |
+| 2026-12-24 | P04 | 3% | 61% |
+| 2026-12-24 | P05 | not recorded | not recorded |
+| 2026-12-24 | P06 | 4% | 61% |
