@@ -26,3 +26,10 @@ PaisaLens: privacy-first expense tracker for India. Parses bank transaction emai
 - Flag Gmail scopes other than gmail.readonly.
 - Flag parser or categoriser changes without a new fixture and test.
 - Flag money handled as floating point.
+
+## Commands
+- `npm test`
+- `npm run typecheck`
+- `npm run lint`
+- `npm run eval`
+- `npx expo start`

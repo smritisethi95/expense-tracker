@@ -1,7 +1,7 @@
 # Progress
 
 ## Status
-- Day 2, last done P06, next P07
+- Day 2, last done P07, next P08
 
 ## Open issues
 - none
@@ -14,3 +14,4 @@
 | 2026-12-24 | P04 | 3% | 61% |
 | 2026-12-24 | P05 | not recorded | not recorded |
 | 2026-12-24 | P06 | 4% | 61% |
+| 2026-12-24 | P07 | 5% | 61% |
