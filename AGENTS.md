@@ -1,5 +1,5 @@
 ## Project
-PaisaLens: privacy-first expense tracker for India. Parses bank transaction emails on-device (Gmail read-only or bundled demo emails), categorises them with explainable rules, shows insights and budgets. Expo React Native + TypeScript (scaffold arrives in P07).
+PaisaLens: privacy-first expense tracker for India. Parses bank transaction emails on-device (Gmail read-only or bundled demo emails), categorises them with explainable rules, shows insights and budgets. Expo React Native + TypeScript (scaffolded in P07).
 ## Working rules
 - Do only the task in the current prompt. Read only the files it names, plus AGENTS.md and PROGRESS.md.
 - Never scan the whole repo. Never open node_modules, lockfiles, ios/, android/, dist/, coverage/.
