@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "konark-neft-credit",
+    "subject": "Konark Bank account alert",
+    "body": "Dear Customer, INR 2,499.00 has been credited to your account XX9012 by NEFT from Acme Demo Pvt Ltd on 05 Feb 2026 at 10:15:30. Ref: N036260012345.",
+    "receivedAt": "2026-03-01T10:00:00+05:30",
+    "from": "noreply@konarkbank.example.com"
+  },
+  "expected": {
+    "amountPaise": 249900,
+    "direction": "CREDIT",
+    "type": "NEFT",
+    "source": "account XX9012",
+    "counterparty": "Acme Demo Pvt Ltd",
+    "occurredAt": "2026-02-05T10:15:30+05:30",
+    "reference": "N036260012345",
+    "formatId": "konark"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "konark-upi-debit",
+    "subject": "Konark Bank account alert",
+    "body": "Dear Customer, INR 875.50 has been debited from your account XX1234 by UPI to rina.demo@example.com on 07 Feb 2026 at 09:03:12. Ref: U036260012347.",
+    "receivedAt": "2026-03-01T10:00:00+05:30",
+    "from": "noreply@konarkbank.example.com"
+  },
+  "expected": {
+    "amountPaise": 87550,
+    "direction": "DEBIT",
+    "type": "UPI",
+    "source": "account XX1234",
+    "counterparty": "rina.demo@example.com",
+    "occurredAt": "2026-02-07T09:03:12+05:30",
+    "reference": "U036260012347",
+    "formatId": "konark"
+  }
+}

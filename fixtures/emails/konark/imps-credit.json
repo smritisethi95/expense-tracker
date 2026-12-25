@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "konark-imps-credit",
+    "subject": "Konark Bank account alert",
+    "body": "Dear Customer, INR 3,500.00 has been credited to your account XX9012 by IMPS from Kavya Test on 10 Feb 2026 at 08:12:30. Ref: I036260012350.",
+    "receivedAt": "2026-03-01T10:00:00+05:30",
+    "from": "noreply@konarkbank.example.com"
+  },
+  "expected": {
+    "amountPaise": 350000,
+    "direction": "CREDIT",
+    "type": "IMPS",
+    "source": "account XX9012",
+    "counterparty": "Kavya Test",
+    "occurredAt": "2026-02-10T08:12:30+05:30",
+    "reference": "I036260012350",
+    "formatId": "konark"
+  }
+}
