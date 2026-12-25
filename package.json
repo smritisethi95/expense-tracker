@@ -35,6 +35,7 @@
     "eslint-config-expo": "~58.0.0",
     "jest": "~30.5.2",
     "jest-expo": "~58.0.0",
+    "tsx": "^4.23.16",
     "typescript": "~6.0.3"
   },
   "scripts": {
@@ -45,7 +46,7 @@
     "lint": "expo lint",
     "test": "jest --silent",
     "typecheck": "tsc --noEmit",
-    "eval": "echo \"eval runner arrives in P16\""
+    "eval": "tsx scripts/eval.ts"
   },
   "private": true,
   "jest": {

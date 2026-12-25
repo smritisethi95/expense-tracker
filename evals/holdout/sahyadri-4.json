@@ -1,0 +1,11 @@
+{
+  "email": {
+    "id": "holdout-sahyadri-4",
+    "subject": "Sahyadri Bank rewards",
+    "body": "Get bonus points on your next card purchase.",
+    "receivedAt": "2026-03-19T10:00:00+05:30",
+    "from": "alerts@sahyadribank.example.com"
+  },
+  "expected": null,
+  "expectedCategory": null
+}

@@ -1,0 +1,11 @@
+{
+  "email": {
+    "id": "holdout-ganga-4",
+    "subject": "Your Ganga Bank OTP",
+    "body": "Your one-time password is 731904. Do not share this code.",
+    "receivedAt": "2026-03-25T10:00:00+05:30",
+    "from": "alerts@gangabank.example.com"
+  },
+  "expected": null,
+  "expectedCategory": null
+}

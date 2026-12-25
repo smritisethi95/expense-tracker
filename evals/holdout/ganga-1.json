@@ -1,0 +1,20 @@
+{
+  "email": {
+    "id": "holdout-ganga-1",
+    "subject": "Ganga Bank debit alert",
+    "body": "Rs 936.40 debited from a/c **6812 on 20-Mar-26 07:55 via UPI to morning.idli@example.com. UPI Ref No 612345678901.",
+    "receivedAt": "2026-03-20T08:00:00+05:30",
+    "from": "alerts@gangabank.example.com"
+  },
+  "expected": {
+    "amountPaise": 93640,
+    "direction": "DEBIT",
+    "type": "UPI",
+    "source": "a/c **6812",
+    "counterparty": "morning.idli@example.com",
+    "occurredAt": "2026-03-20T07:55:00+05:30",
+    "reference": "612345678901",
+    "formatId": "ganga"
+  },
+  "expectedCategory": "Food & Dining"
+}

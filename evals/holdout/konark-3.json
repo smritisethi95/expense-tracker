@@ -1,0 +1,20 @@
+{
+  "email": {
+    "id": "holdout-konark-3",
+    "subject": "Konark Bank card alert",
+    "body": "Your Konark Credit Card XX8899 was used for INR 4,299.00 at Cedar Grove Store on 28 Mar 2026 at 18:02:44. Ref: C046260045680.",
+    "receivedAt": "2026-03-28T18:04:00+05:30",
+    "from": "noreply@konarkbank.example.com"
+  },
+  "expected": {
+    "amountPaise": 429900,
+    "direction": "DEBIT",
+    "type": "CARD",
+    "source": "Credit Card XX8899",
+    "counterparty": "Cedar Grove Store",
+    "occurredAt": "2026-03-28T18:02:44+05:30",
+    "reference": "C046260045680",
+    "formatId": "konark"
+  },
+  "expectedCategory": "Shopping"
+}
