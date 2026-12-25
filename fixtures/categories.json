@@ -1,0 +1,22 @@
+{
+  "sahyadri-card-debit": "Groceries",
+  "sahyadri-imps-debit": "Shopping",
+  "sahyadri-neft-credit": "Income",
+  "sahyadri-other-credit": "Income",
+  "sahyadri-upi-credit": "Income",
+  "sahyadri-upi-debit": "Food & Dining",
+  "ganga-card-debit": "Groceries",
+  "ganga-imps-credit": "Income",
+  "ganga-imps-debit": "Transfers",
+  "ganga-neft-credit": "Income",
+  "ganga-neft-debit": "Shopping",
+  "ganga-upi-credit": "Income",
+  "ganga-upi-debit": "Food & Dining",
+  "konark-card-debit": "Groceries",
+  "konark-imps-credit": "Income",
+  "konark-imps-debit": "Transfers",
+  "konark-neft-credit": "Income",
+  "konark-neft-debit": "Shopping",
+  "konark-upi-credit": "Income",
+  "konark-upi-debit": "Transfers"
+}

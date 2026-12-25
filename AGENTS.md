@@ -1,6 +1,7 @@
 ## Project
 PaisaLens: privacy-first expense tracker for India. Parses bank transaction emails on-device (Gmail read-only or bundled demo emails), categorises them with explainable rules, shows insights and budgets. Expo React Native + TypeScript (scaffolded in P07).
 ## Working rules
+- Never pass a component directly as a render prop (renderItem etc.); wrap it as JSX, because the React Compiler adds hooks to components.
 - Do only the task in the current prompt. Read only the files it names, plus AGENTS.md and PROGRESS.md.
 - Never scan the whole repo. Never open node_modules, lockfiles, ios/, android/, dist/, coverage/.
 - No unrequested refactors, renames or new dependencies. If a dependency is essential, justify it in one line.
