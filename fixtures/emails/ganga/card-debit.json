@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "ganga-card-debit",
+    "subject": "Ganga Bank transaction alert",
+    "body": "Rs 799.00 spent on Card ending 4321 at Mango Moon Market on 09-Feb-26 18:10. Card Ref No 412345678907.",
+    "receivedAt": "2026-03-01T10:00:00+05:30",
+    "from": "alerts@gangabank.example.com"
+  },
+  "expected": {
+    "amountPaise": 79900,
+    "direction": "DEBIT",
+    "type": "CARD",
+    "source": "Card ending 4321",
+    "counterparty": "Mango Moon Market",
+    "occurredAt": "2026-02-09T18:10:00+05:30",
+    "reference": "412345678907",
+    "formatId": "ganga"
+  }
+}

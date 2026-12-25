@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "ganga-neft-debit",
+    "subject": "Ganga Bank transaction alert",
+    "body": "Rs 3,450.75 debited from a/c **5678 on 05-Feb-26 10:05 via NEFT to Blue Mango Supplies. NEFT Ref No 412345678903.",
+    "receivedAt": "2026-03-01T10:00:00+05:30",
+    "from": "alerts@gangabank.example.com"
+  },
+  "expected": {
+    "amountPaise": 345075,
+    "direction": "DEBIT",
+    "type": "NEFT",
+    "source": "a/c **5678",
+    "counterparty": "Blue Mango Supplies",
+    "occurredAt": "2026-02-05T10:05:00+05:30",
+    "reference": "412345678903",
+    "formatId": "ganga"
+  }
+}

@@ -11,10 +11,15 @@ interface Fixture {
   expected: Omit<ParsedTxn, "spans"> | null;
 }
 
-const folder = join(__dirname, "../../../fixtures/emails/sahyadri");
-const fixtures: Fixture[] = readdirSync(folder)
-  .filter((file) => file.endsWith(".json"))
-  .map((file) => JSON.parse(readFileSync(join(folder, file), "utf8")));
+const emailsFolder = join(__dirname, "../../../fixtures/emails");
+const fixtures: Fixture[] = readdirSync(emailsFolder, { withFileTypes: true })
+  .filter((entry) => entry.isDirectory())
+  .flatMap((entry) => {
+    const folder = join(emailsFolder, entry.name);
+    return readdirSync(folder)
+      .filter((file) => file.endsWith(".json"))
+      .map((file) => JSON.parse(readFileSync(join(folder, file), "utf8")) as Fixture);
+  });
 
 test.each(fixtures)("$email.id", ({ email, expected }) => {
   const result = parseEmail(email);

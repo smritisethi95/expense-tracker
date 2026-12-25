@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "ganga-neft-credit",
+    "subject": "Ganga Bank transaction alert",
+    "body": "Rs 8,000.00 credited to a/c XX1234 on 06-Feb-26 12:30 via NEFT from Anaya Demo. NEFT Ref No 412345678904.",
+    "receivedAt": "2026-03-01T10:00:00+05:30",
+    "from": "alerts@gangabank.example.com"
+  },
+  "expected": {
+    "amountPaise": 800000,
+    "direction": "CREDIT",
+    "type": "NEFT",
+    "source": "a/c XX1234",
+    "counterparty": "Anaya Demo",
+    "occurredAt": "2026-02-06T12:30:00+05:30",
+    "reference": "412345678904",
+    "formatId": "ganga"
+  }
+}
