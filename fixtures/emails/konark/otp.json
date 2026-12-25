@@ -1,0 +1,10 @@
+{
+  "email": {
+    "id": "konark-otp",
+    "subject": "Your Konark Bank OTP",
+    "body": "Dear Customer, your one-time password is 628194. Never share it with anyone.",
+    "receivedAt": "2026-03-01T10:00:00+05:30",
+    "from": "noreply@konarkbank.example.com"
+  },
+  "expected": null
+}

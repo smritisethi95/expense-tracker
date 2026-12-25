@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "sahyadri-other-credit",
+    "subject": "Sahyadri Bank transaction alert",
+    "body": "Sahyadri Bank A/c XX1234\nOTHER CREDIT: INR 0.01\nOn: 2026-02-28 12:00 IST",
+    "receivedAt": "2026-03-01T10:00:00+05:30",
+    "from": "alerts@sahyadribank.example.com"
+  },
+  "expected": {
+    "amountPaise": 1,
+    "direction": "CREDIT",
+    "type": "OTHER",
+    "source": "Sahyadri Bank A/c XX1234",
+    "counterparty": "",
+    "occurredAt": "2026-02-28T12:00:00+05:30",
+    "reference": "",
+    "formatId": "sahyadri"
+  }
+}

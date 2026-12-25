@@ -1,0 +1,10 @@
+{
+  "email": {
+    "id": "konark-statement-ready",
+    "subject": "Your account statement is ready",
+    "body": "Dear Customer, your February 2026 account statement is ready to view in Konark NetBanking.",
+    "receivedAt": "2026-03-01T10:00:00+05:30",
+    "from": "noreply@konarkbank.example.com"
+  },
+  "expected": null
+}

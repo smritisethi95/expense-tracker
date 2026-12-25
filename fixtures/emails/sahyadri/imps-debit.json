@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "sahyadri-imps-debit",
+    "subject": "Sahyadri Bank transaction alert",
+    "body": "Sahyadri Bank A/c XX1234\nIMPS DEBIT: Rs. 1,234.50\nOn: 2026-02-04 13:05 IST\nTo: Paper Kite Demo\nRef: SYN-IMPS-04",
+    "receivedAt": "2026-03-01T10:00:00+05:30",
+    "from": "alerts@sahyadribank.example.com"
+  },
+  "expected": {
+    "amountPaise": 123450,
+    "direction": "DEBIT",
+    "type": "IMPS",
+    "source": "Sahyadri Bank A/c XX1234",
+    "counterparty": "Paper Kite Demo",
+    "occurredAt": "2026-02-04T13:05:00+05:30",
+    "reference": "SYN-IMPS-04",
+    "formatId": "sahyadri"
+  }
+}

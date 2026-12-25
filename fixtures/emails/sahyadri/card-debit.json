@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "sahyadri-card-debit",
+    "subject": "Sahyadri Bank transaction alert",
+    "body": "Sahyadri Bank Card XX4321\nCARD DEBIT: ₹1,234\nOn: 29/02/2024 17:48 IST\nTo: 🛒 Mango Moon Market\nRef: SYN-CARD-05",
+    "receivedAt": "2026-03-01T10:00:00+05:30",
+    "from": "alerts@sahyadribank.example.com"
+  },
+  "expected": {
+    "amountPaise": 123400,
+    "direction": "DEBIT",
+    "type": "CARD",
+    "source": "Sahyadri Bank Card XX4321",
+    "counterparty": "🛒 Mango Moon Market",
+    "occurredAt": "2024-02-29T17:48:00+05:30",
+    "reference": "SYN-CARD-05",
+    "formatId": "sahyadri"
+  }
+}

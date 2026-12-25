@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "konark-neft-debit",
+    "subject": "Konark Bank account alert",
+    "body": "Dear Customer, INR 5,000.00 has been debited from your account XX9012 by NEFT to Blue Mango Supplies on 06 Feb 2026 at 11:30:45. Ref: N036260012346.",
+    "receivedAt": "2026-03-01T10:00:00+05:30",
+    "from": "noreply@konarkbank.example.com"
+  },
+  "expected": {
+    "amountPaise": 500000,
+    "direction": "DEBIT",
+    "type": "NEFT",
+    "source": "account XX9012",
+    "counterparty": "Blue Mango Supplies",
+    "occurredAt": "2026-02-06T11:30:45+05:30",
+    "reference": "N036260012346",
+    "formatId": "konark"
+  }
+}

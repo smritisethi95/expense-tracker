@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "ganga-imps-credit",
+    "subject": "Ganga Bank transaction alert",
+    "body": "Rs 1,100.00 credited to a/c **5678 on 08-Feb-26 08:02 via IMPS from Kavya Test. IMPS Ref No 412345678906.",
+    "receivedAt": "2026-03-01T10:00:00+05:30",
+    "from": "alerts@gangabank.example.com"
+  },
+  "expected": {
+    "amountPaise": 110000,
+    "direction": "CREDIT",
+    "type": "IMPS",
+    "source": "a/c **5678",
+    "counterparty": "Kavya Test",
+    "occurredAt": "2026-02-08T08:02:00+05:30",
+    "reference": "412345678906",
+    "formatId": "ganga"
+  }
+}

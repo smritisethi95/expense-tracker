@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "konark-upi-credit",
+    "subject": "Konark Bank account alert",
+    "body": "Dear Customer, INR 1,200.00 has been credited to your account XX1234 by UPI from Mira Demo on 08 Feb 2026 at 13:22:01. Ref: U036260012348.",
+    "receivedAt": "2026-03-01T10:00:00+05:30",
+    "from": "noreply@konarkbank.example.com"
+  },
+  "expected": {
+    "amountPaise": 120000,
+    "direction": "CREDIT",
+    "type": "UPI",
+    "source": "account XX1234",
+    "counterparty": "Mira Demo",
+    "occurredAt": "2026-02-08T13:22:01+05:30",
+    "reference": "U036260012348",
+    "formatId": "konark"
+  }
+}

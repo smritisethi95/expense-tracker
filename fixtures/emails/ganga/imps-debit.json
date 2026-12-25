@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "ganga-imps-debit",
+    "subject": "Ganga Bank transaction alert",
+    "body": "Rs 625.00 debited from a/c **5678 on 07-Feb-26 17:40 via IMPS to arjun.demo@pay.example.com. IMPS Ref No 412345678905.",
+    "receivedAt": "2026-03-01T10:00:00+05:30",
+    "from": "alerts@gangabank.example.com"
+  },
+  "expected": {
+    "amountPaise": 62500,
+    "direction": "DEBIT",
+    "type": "IMPS",
+    "source": "a/c **5678",
+    "counterparty": "arjun.demo@pay.example.com",
+    "occurredAt": "2026-02-07T17:40:00+05:30",
+    "reference": "412345678905",
+    "formatId": "ganga"
+  }
+}

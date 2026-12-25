@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "sahyadri-upi-credit",
+    "subject": "Sahyadri Bank transaction alert",
+    "body": "Sahyadri Bank A/c XX1234\nUPI CREDIT: INR 1234.5\nOn: 2026-03-01 00:01 IST\nFrom: mira-demo@example.com\nRef: SYN-UPI-02",
+    "receivedAt": "2026-03-01T10:00:00+05:30",
+    "from": "alerts@sahyadribank.example.com"
+  },
+  "expected": {
+    "amountPaise": 123450,
+    "direction": "CREDIT",
+    "type": "UPI",
+    "source": "Sahyadri Bank A/c XX1234",
+    "counterparty": "mira-demo@example.com",
+    "occurredAt": "2026-03-01T00:01:00+05:30",
+    "reference": "SYN-UPI-02",
+    "formatId": "sahyadri"
+  }
+}

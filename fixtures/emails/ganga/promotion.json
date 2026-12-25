@@ -1,0 +1,10 @@
+{
+  "email": {
+    "id": "ganga-promotion",
+    "subject": "Ganga Bank rewards",
+    "body": "Ganga Bank festive offer: get 5% rewards on your next purchase.",
+    "receivedAt": "2026-03-01T10:00:00+05:30",
+    "from": "alerts@gangabank.example.com"
+  },
+  "expected": null
+}

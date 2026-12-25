@@ -42,6 +42,6 @@ Mark each applicable cell after verifying the result in the web build or install
 | Check screen reader labels, scaled text and readable budget status without colour. | ☐ | ☐ |
 | Navigate by keyboard and verify only demo import is available. | ☐ | N/A |
 | Grant Gmail read-only access. Sync alerts aged 1, 89 and 91 days twice. Only the two newest appear, each once. | N/A | ☐ |
-| Simulate a rejected refresh token. Verify “Reconnect Gmail” appears and existing records persist. | N/A | ☐ |
+| Simulate a Gmail authorization error. Verify “Reconnect Gmail” appears and existing records persist. | N/A | ☐ |
 | In airplane mode, review and edit synced records, view insights and update a budget. | N/A | ☐ |
 | Parse 500 local emails in under 5 seconds on a mid-range phone, excluding network time. | N/A | ☐ |
