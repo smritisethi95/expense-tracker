@@ -55,7 +55,7 @@ export default function Transactions() {
     );
   }
   return (
-    <FlatList data={rows} renderItem={TransactionRow} keyExtractor={(item) => item.id}
+    <FlatList data={rows} renderItem={({ item }) => <TransactionRow item={item} />} keyExtractor={(item) => item.id}
       style={styles.screen} contentContainerStyle={styles.content}
       ListHeaderComponent={<Text style={styles.label}>DEMO  /  {rows.length} TRANSACTIONS</Text>} />
   );
