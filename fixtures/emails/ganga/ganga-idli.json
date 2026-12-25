@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "ganga-idli",
+    "from": "alerts@gangabank.example.com",
+    "subject": "Ganga Bank debit alert",
+    "body": "Rs 245.00 debited from a/c **7319 on 14-Apr-26 08:15 via UPI to kaveri.idli@example.com. UPI Ref No 71426000001.",
+    "receivedAt": "2026-04-14T08:18:00+05:30"
+  },
+  "expected": {
+    "amountPaise": 24500,
+    "direction": "DEBIT",
+    "type": "UPI",
+    "source": "a/c **7319",
+    "counterparty": "kaveri.idli@example.com",
+    "occurredAt": "2026-04-14T08:15:00+05:30",
+    "reference": "71426000001",
+    "formatId": "ganga"
+  }
+}

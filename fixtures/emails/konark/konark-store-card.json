@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "konark-store-card",
+    "from": "noreply@konarkbank.example.com",
+    "subject": "Konark Bank card alert",
+    "body": "Your Konark Credit Card XX2468 was used for INR 2,730.00 at Cedar Store on 17 Apr 2026 at 11:40:20. Ref: K170426002.",
+    "receivedAt": "2026-04-17T11:42:00+05:30"
+  },
+  "expected": {
+    "amountPaise": 273000,
+    "direction": "DEBIT",
+    "type": "CARD",
+    "source": "Credit Card XX2468",
+    "counterparty": "Cedar Store",
+    "occurredAt": "2026-04-17T11:40:20+05:30",
+    "reference": "K170426002",
+    "formatId": "konark"
+  }
+}
