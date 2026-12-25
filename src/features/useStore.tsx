@@ -1,6 +1,6 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 import { asyncStorageStore as store } from "../data/asyncStorageStore";
-import type { Snapshot } from "../data/store";
+import type { Budget, Snapshot } from "../data/store";
 import { normalise } from "../domain/categoriser";
 import type { Transaction } from "../domain/transaction";
 import { buildDemoEmails } from "../sources/demo";
@@ -11,6 +11,7 @@ interface StoreState {
   busy: boolean;
   error: string;
   loadDemo: () => Promise<void>;
+  saveBudget: (budget: Budget) => Promise<boolean>;
   save: (txn: Transaction, category: Transaction["category"], tags: string[], apply: boolean) => Promise<boolean>;
 }
 
@@ -64,7 +65,10 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   }
 
   return (
-    <StoreContext.Provider value={{ snapshot, busy, error, loadDemo, save }}>
+    <StoreContext.Provider value={{
+      snapshot, busy, error, loadDemo, save,
+      saveBudget: (budget) => change(() => store.saveBudget("demo", budget)),
+    }}>
       {children}
     </StoreContext.Provider>
   );
