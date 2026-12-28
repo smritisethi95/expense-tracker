@@ -18,5 +18,11 @@
   "konark-neft-credit": "Income",
   "konark-neft-debit": "Shopping",
   "konark-upi-credit": "Income",
-  "konark-upi-debit": "Transfers"
+  "konark-upi-debit": "Transfers",
+  "sahyadri-tiffin": "Food & Dining",
+  "sahyadri-traders": "Shopping",
+  "ganga-idli": "Food & Dining",
+  "ganga-market": "Groceries",
+  "konark-dhaba": "Food & Dining",
+  "konark-store-card": "Shopping"
 }

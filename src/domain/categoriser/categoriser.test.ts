@@ -50,6 +50,27 @@ test("UPI overrides match the full address and take precedence over built-ins", 
   expect(categorise(debit("cloudchai@example.com.extra"), [rule]).category).toBe("Other");
 });
 
+test.each([
+  ["New Dosa Tiffin", "Food & Dining", "tiffin"],
+  ["Kaveri idli@example.com", "Food & Dining", "idli"],
+  ["Orchid Traders", "Shopping", "traders"],
+])("keyword %s is matched as a whole word", (merchant, category, keyword) => {
+  expect(categorise(debit(merchant))).toMatchObject({
+    category, matchedValue: keyword, origin: "builtin",
+  });
+});
+
+test("keyword rules do not match inside a larger word", () => {
+  expect(categorise(debit("Storey House"))).toMatchObject({ category: "Other", origin: "default" });
+});
+
+test("user keyword matches win over built-in keyword matches", () => {
+  const rule: Rule = { ...books, value: "new tiffin cafe", category: "Groceries" };
+  expect(categorise(debit("New Tiffin Cafe"), [rule])).toMatchObject({
+    category: "Groceries", origin: "user", matchedValue: "new tiffin cafe",
+  });
+});
+
 test("defaults depend on direction only when no rule matches", () => {
   expect(categorise(debit("Unknown")).category).toBe("Other");
   expect(categorise({ direction: "CREDIT", counterparty: "" })).toMatchObject({

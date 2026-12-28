@@ -12,6 +12,7 @@ interface StoreState {
   error: string;
   loadDemo: () => Promise<void>;
   saveBudget: (budget: Budget) => Promise<boolean>;
+  clearAll: () => Promise<boolean>;
   save: (txn: Transaction, category: Transaction["category"], tags: string[], apply: boolean) => Promise<boolean>;
 }
 
@@ -68,6 +69,10 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     <StoreContext.Provider value={{
       snapshot, busy, error, loadDemo, save,
       saveBudget: (budget) => change(() => store.saveBudget("demo", budget)),
+      clearAll: () => change(async () => {
+        await store.clearDataset("demo");
+        await store.clearDataset("gmail");
+      }),
     }}>
       {children}
     </StoreContext.Provider>

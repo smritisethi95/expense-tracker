@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "ganga-market",
+    "from": "alerts@gangabank.example.com",
+    "subject": "Ganga Bank debit alert",
+    "body": "Rs 1,860.00 debited from a/c **7319 on 15-Apr-26 17:30 via NEFT to Willow Market. NEFT Ref No 71426000002.",
+    "receivedAt": "2026-04-15T17:32:00+05:30"
+  },
+  "expected": {
+    "amountPaise": 186000,
+    "direction": "DEBIT",
+    "type": "NEFT",
+    "source": "a/c **7319",
+    "counterparty": "Willow Market",
+    "occurredAt": "2026-04-15T17:30:00+05:30",
+    "reference": "71426000002",
+    "formatId": "ganga"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "email": {
+    "id": "holdout-sahyadri-2",
+    "subject": "Sahyadri Bank transaction alert",
+    "body": "Sahyadri Bank A/c XX2468\nNEFT CREDIT: INR 18500.00\nOn: 16/03/2026 08:04 IST\nFrom: Neel Demo\nRef: SH-246802",
+    "receivedAt": "2026-03-16T08:10:00+05:30",
+    "from": "alerts@sahyadribank.example.com"
+  },
+  "expected": {
+    "amountPaise": 1850000,
+    "direction": "CREDIT",
+    "type": "NEFT",
+    "source": "Sahyadri Bank A/c XX2468",
+    "counterparty": "Neel Demo",
+    "occurredAt": "2026-03-16T08:04:00+05:30",
+    "reference": "SH-246802",
+    "formatId": "sahyadri"
+  },
+  "expectedCategory": "Income"
+}

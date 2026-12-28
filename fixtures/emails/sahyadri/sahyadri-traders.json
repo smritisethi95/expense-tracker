@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "sahyadri-traders",
+    "from": "alerts@sahyadribank.example.com",
+    "subject": "Sahyadri Bank transaction alert",
+    "body": "Sahyadri Bank A/c XX1357\nNEFT DEBIT: INR 4,200.00\nOn: 13/04/2026 15:05 IST\nTo: Orchid Traders\nRef: S-TRD-02",
+    "receivedAt": "2026-04-13T15:07:00+05:30"
+  },
+  "expected": {
+    "amountPaise": 420000,
+    "direction": "DEBIT",
+    "type": "NEFT",
+    "source": "Sahyadri Bank A/c XX1357",
+    "counterparty": "Orchid Traders",
+    "occurredAt": "2026-04-13T15:05:00+05:30",
+    "reference": "S-TRD-02",
+    "formatId": "sahyadri"
+  }
+}

@@ -32,18 +32,40 @@ const keywords = [
   builtin("chai", "Food & Dining"),
   builtin("cafe", "Food & Dining"),
   builtin("restaurant", "Food & Dining"),
+  builtin("meal", "Food & Dining"),
+  builtin("meals", "Food & Dining"),
+  builtin("tiffin", "Food & Dining"),
+  builtin("idli", "Food & Dining"),
+  builtin("dosa", "Food & Dining"),
+  builtin("kitchen", "Food & Dining"),
+  builtin("dhaba", "Food & Dining"),
   builtin("market", "Groceries"),
   builtin("grocery", "Groceries"),
+  builtin("mart", "Groceries"),
+  builtin("store", "Shopping"),
+  builtin("supplies", "Shopping"),
+  builtin("traders", "Shopping"),
   builtin("mall", "Shopping"),
   builtin("metro", "Travel"),
   builtin("taxi", "Travel"),
+  builtin("train", "Travel"),
+  builtin("bus", "Travel"),
+  builtin("airline", "Travel"),
+  builtin("hotel", "Travel"),
   builtin("electricity", "Bills & Utilities"),
   builtin("broadband", "Bills & Utilities"),
+  builtin("water", "Bills & Utilities"),
+  builtin("gas", "Bills & Utilities"),
   builtin("rent", "Rent"),
   builtin("salary", "Income"),
   builtin("cinema", "Entertainment"),
+  builtin("movie", "Entertainment"),
+  builtin("streaming", "Entertainment"),
   builtin("pharmacy", "Health"),
+  builtin("clinic", "Health"),
+  builtin("hospital", "Health"),
   builtin("bookstore", "Books"),
+  builtin("bookshop", "Books"),
 ];
 
 export const builtinRules: readonly Rule[] = [...exactRules, ...keywords];
@@ -57,7 +79,7 @@ export function matchesRule(merchant: string, rule: Rule): boolean {
 export function findBuiltin(merchant: string): Rule | undefined {
   const exact = exactRules.find((rule) => matchesRule(merchant, rule));
   if (exact) return exact;
-  const [name] = merchant.split("@");
-  const words = name.split(/[^\p{L}\p{N}]+/u);
+  const [localPart] = merchant.split("@");
+  const words = localPart.split(/[^\p{L}\p{N}]+/u);
   return keywords.find((rule) => words.includes(rule.value));
 }

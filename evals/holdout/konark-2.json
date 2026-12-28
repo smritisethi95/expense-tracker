@@ -1,0 +1,20 @@
+{
+  "email": {
+    "id": "holdout-konark-2",
+    "subject": "Konark Bank account alert",
+    "body": "Dear Customer, INR 1,125.00 has been debited from your account XX4321 by UPI to Tulsi Meals on 27 Mar 2026 at 20:04:31. Ref: U046260045679.",
+    "receivedAt": "2026-03-27T20:05:00+05:30",
+    "from": "noreply@konarkbank.example.com"
+  },
+  "expected": {
+    "amountPaise": 112500,
+    "direction": "DEBIT",
+    "type": "UPI",
+    "source": "account XX4321",
+    "counterparty": "Tulsi Meals",
+    "occurredAt": "2026-03-27T20:04:31+05:30",
+    "reference": "U046260045679",
+    "formatId": "konark"
+  },
+  "expectedCategory": "Food & Dining"
+}

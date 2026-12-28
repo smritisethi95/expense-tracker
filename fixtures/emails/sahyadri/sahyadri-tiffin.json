@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "sahyadri-tiffin",
+    "from": "alerts@sahyadribank.example.com",
+    "subject": "Sahyadri Bank transaction alert",
+    "body": "Sahyadri Bank A/c XX1357\nUPI DEBIT: ₹386.00\nOn: 12/04/2026 12:20 IST\nTo: New Dosa Tiffin\nRef: S-TIF-01",
+    "receivedAt": "2026-04-12T12:22:00+05:30"
+  },
+  "expected": {
+    "amountPaise": 38600,
+    "direction": "DEBIT",
+    "type": "UPI",
+    "source": "Sahyadri Bank A/c XX1357",
+    "counterparty": "New Dosa Tiffin",
+    "occurredAt": "2026-04-12T12:20:00+05:30",
+    "reference": "S-TIF-01",
+    "formatId": "sahyadri"
+  }
+}

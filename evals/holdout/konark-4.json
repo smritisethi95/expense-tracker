@@ -1,0 +1,11 @@
+{
+  "email": {
+    "id": "holdout-konark-4",
+    "subject": "Your account statement is ready",
+    "body": "Dear Customer, your March 2026 statement is ready to view online.",
+    "receivedAt": "2026-03-30T09:00:00+05:30",
+    "from": "noreply@konarkbank.example.com"
+  },
+  "expected": null,
+  "expectedCategory": null
+}

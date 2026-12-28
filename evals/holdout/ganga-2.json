@@ -1,0 +1,20 @@
+{
+  "email": {
+    "id": "holdout-ganga-2",
+    "subject": "Ganga Bank credit alert",
+    "body": "Rs 12,750.00 credited to a/c **6812 on 22-Mar-26 16:20 via NEFT from Tara Sample. NEFT Ref No 612345678902.",
+    "receivedAt": "2026-03-22T16:22:00+05:30",
+    "from": "alerts@gangabank.example.com"
+  },
+  "expected": {
+    "amountPaise": 1275000,
+    "direction": "CREDIT",
+    "type": "NEFT",
+    "source": "a/c **6812",
+    "counterparty": "Tara Sample",
+    "occurredAt": "2026-03-22T16:20:00+05:30",
+    "reference": "612345678902",
+    "formatId": "ganga"
+  },
+  "expectedCategory": "Income"
+}

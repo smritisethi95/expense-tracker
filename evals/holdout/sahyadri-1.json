@@ -1,0 +1,20 @@
+{
+  "email": {
+    "id": "holdout-sahyadri-1",
+    "subject": "Sahyadri Bank transaction alert",
+    "body": "Sahyadri Bank A/c XX2468\nUPI DEBIT: ₹742.60\nOn: 14/03/2026 19:42 IST\nTo: tiffin.test@example.com\nRef: SH-246801",
+    "receivedAt": "2026-03-14T20:00:00+05:30",
+    "from": "alerts@sahyadribank.example.com"
+  },
+  "expected": {
+    "amountPaise": 74260,
+    "direction": "DEBIT",
+    "type": "UPI",
+    "source": "Sahyadri Bank A/c XX2468",
+    "counterparty": "tiffin.test@example.com",
+    "occurredAt": "2026-03-14T19:42:00+05:30",
+    "reference": "SH-246801",
+    "formatId": "sahyadri"
+  },
+  "expectedCategory": "Food & Dining"
+}
