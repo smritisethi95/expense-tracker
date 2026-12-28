@@ -1,7 +1,7 @@
 # Progress
 
 ## Status
-- Day 5, last done B1-2, next P17
+- Day 5, last done P17, next P18
 
 ## Open issues
 - none
@@ -26,3 +26,4 @@
 | 2026-12-25 | P15 | 10% | 59% |
 | 2026-12-25 | P16 | 13% | 58% |
 | 2026-12-25 | B1-2 | 13% | 58% |
+| 2026-12-25 | P17 | 14% | 58% |
