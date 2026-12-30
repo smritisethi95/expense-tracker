@@ -11,6 +11,6 @@ eas deploy --prod
 eas build --platform android --profile preview
 ```
 
-Web URL: `<EAS_HOSTING_WEB_URL>`
+Web URL: https://paisalens--nqpt5upzpv.expo.app
 
-APK link: `<EAS_BUILD_APK_URL>`
+APK link: https://paisalens.expo.app

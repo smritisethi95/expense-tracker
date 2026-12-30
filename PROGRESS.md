@@ -1,7 +1,7 @@
 # Progress
 
 ## Status
-- Day 5, last done P17, next P18
+- Day 6, last done P18, next P19 (awaiting prompt)
 
 ## Open issues
 - none
@@ -27,3 +27,4 @@
 | 2026-12-25 | P16 | 13% | 58% |
 | 2026-12-25 | B1-2 | 13% | 58% |
 | 2026-12-25 | P17 | 14% | 58% |
+| 2026-12-28 | P18 | 4% | 99% |
