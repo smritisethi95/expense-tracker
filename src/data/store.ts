@@ -1,6 +1,7 @@
 import type { Category } from "../domain/categories";
 import type { Rule } from "../domain/categoriser/rules";
 import type { Dataset, Transaction } from "../domain/transaction";
+import type { SenderMapping } from "../domain/parser";
 
 export function normaliseReference(reference: string): string {
   return reference.toUpperCase().replace(/[^A-Z0-9]/g, "");
@@ -19,6 +20,7 @@ export interface Snapshot {
   budgets: Budget[];
   tags: string[];
   lastSync: string | null;
+  senderMappings: SenderMapping[];
 }
 
 export interface TransactionStore {
@@ -31,5 +33,7 @@ export interface TransactionStore {
   saveRule(dataset: Dataset, rule: Rule): Promise<void>;
   saveBudget(dataset: Dataset, budget: Budget): Promise<void>;
   saveLastSync(dataset: Dataset, timestamp: string): Promise<void>;
+  saveSenderMapping(dataset: Dataset, mapping: SenderMapping): Promise<void>;
+  removeSenderMapping(dataset: Dataset, address: string): Promise<void>;
   clearDataset(dataset: Dataset): Promise<void>;
 }

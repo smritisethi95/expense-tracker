@@ -35,29 +35,43 @@ function TransactionRow({ item }: { item: Transaction }) {
 }
 
 export default function Transactions() {
-  const { snapshot, loadDemo, busy, error } = useStore();
+  const { snapshot, dataset, setDataset, counts, loadDemo, busy, error } = useStore();
   const rows = useMemo(() => [...(snapshot?.transactions ?? [])].sort(
     (a, b) => Date.parse(b.occurredAt) - Date.parse(a.occurredAt)
   ), [snapshot]);
 
   if (busy && !rows.length) return <ActivityIndicator style={list.center} color={colors.green} />;
+  const chooser = (
+    <View style={styles.wrap}>
+      {(["gmail", "demo"] as const).map((name) => (
+        <Pressable key={name} accessibilityRole="button" accessibilityLabel={`Show ${name} transactions`}
+          accessibilityState={{ selected: dataset === name }} onPress={() => setDataset(name)}
+          style={[list.choice, dataset === name && list.choiceSelected]}>
+          <Text style={dataset === name ? list.choiceTextSelected : styles.muted}>
+            {name === "gmail" ? "Gmail" : "Demo"} ({counts[name]})
+          </Text>
+        </Pressable>
+      ))}
+    </View>
+  );
   if (!rows.length) {
     return (
       <View style={list.center}>
+        {chooser}
         <Text style={styles.title}>No transactions yet</Text>
-        <Text style={list.hint}>Explore two months of sample bank alerts. Your edits stay on this device.</Text>
+        <Text style={list.hint}>{dataset === "gmail" ? "No matching bank alerts imported yet. Check your sender mapping and sync status in Settings." : "Explore two months of sample bank alerts. Your edits stay on this device."}</Text>
         {!!error && <Text accessibilityRole="alert" style={styles.error}>{error}</Text>}
-        <Pressable accessibilityLabel="Load demo data" accessibilityRole="button" onPress={loadDemo}
+        {dataset === "demo" && <Pressable accessibilityLabel="Load demo data" accessibilityRole="button" onPress={loadDemo}
           style={({ pressed }) => [styles.button, pressed && styles.pressed]}>
           <Text style={styles.buttonText}>Load demo data</Text>
-        </Pressable>
+        </Pressable>}
       </View>
     );
   }
   return (
     <FlatList data={rows} renderItem={({ item }) => <TransactionRow item={item} />} keyExtractor={(item) => item.id}
       style={styles.screen} contentContainerStyle={styles.content}
-      ListHeaderComponent={<Text style={styles.label}>DEMO  /  {rows.length} TRANSACTIONS</Text>} />
+      ListHeaderComponent={<View style={{ gap: 12 }}>{chooser}<Text style={styles.label}>{dataset.toUpperCase()}  /  {rows.length} TRANSACTIONS</Text></View>} />
   );
 }
 
@@ -69,4 +83,7 @@ const list = StyleSheet.create({
   party: { flex: 1, fontWeight: "600", fontSize: 16, color: colors.ink },
   details: { flex: 1, gap: 8 },
   chip: { backgroundColor: "#e1efeb", color: "#155448", paddingVertical: 4, paddingHorizontal: 10, borderRadius: 14, fontSize: 13 },
+  choice: { paddingVertical: 9, paddingHorizontal: 14, borderWidth: 1, borderColor: colors.border, borderRadius: 18 },
+  choiceSelected: { backgroundColor: colors.green },
+  choiceTextSelected: { color: "white", fontWeight: "700" },
 });

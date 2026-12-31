@@ -54,6 +54,7 @@ test.each([
   ["New Dosa Tiffin", "Food & Dining", "tiffin"],
   ["Kaveri idli@example.com", "Food & Dining", "idli"],
   ["Orchid Traders", "Shopping", "traders"],
+  ["YouTube", "Entertainment", "youtube"],
 ])("keyword %s is matched as a whole word", (merchant, category, keyword) => {
   expect(categorise(debit(merchant))).toMatchObject({
     category, matchedValue: keyword, origin: "builtin",

@@ -9,11 +9,11 @@ const key = (dataset: Dataset) => `paisalens:transactions:${dataset}`;
 async function load(dataset: Dataset): Promise<Snapshot> {
   const json = await AsyncStorage.getItem(key(dataset));
   if (json === null) {
-    return { version: 1, transactions: [], rules: [], budgets: [], tags: [], lastSync: null };
+    return { version: 1, transactions: [], rules: [], budgets: [], tags: [], lastSync: null, senderMappings: [] };
   }
   const snapshot: Snapshot = JSON.parse(json);
   if (snapshot.version !== 1) throw new Error("Unsupported transaction snapshot version");
-  return snapshot;
+  return { ...snapshot, senderMappings: snapshot.senderMappings ?? [] };
 }
 
 // Share the queue across store instances and let the next write retry after a failure.
@@ -127,6 +127,30 @@ export const asyncStorageStore: TransactionStore = {
   saveLastSync(dataset, timestamp) {
     return mutate(dataset, (snapshot) => {
       snapshot.lastSync = timestamp;
+    });
+  },
+
+  saveSenderMapping(dataset, mapping) {
+    return mutate(dataset, (snapshot) => {
+      const address = mapping.address.trim().toLowerCase();
+      if (dataset !== "gmail" || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(address) ||
+          !["sahyadri", "ganga", "konark"].includes(mapping.format)) {
+        throw new Error("Invalid sender mapping");
+      }
+      const previous = snapshot.senderMappings.find((item) => item.address === address);
+      snapshot.senderMappings = [
+        ...snapshot.senderMappings.filter((item) => item.address !== address),
+        { address, format: mapping.format },
+      ];
+      // Revisit earlier Gmail messages that were skipped before this mapping existed.
+      if (previous?.format !== mapping.format) snapshot.lastSync = null;
+    });
+  },
+
+  removeSenderMapping(dataset, address) {
+    return mutate(dataset, (snapshot) => {
+      if (dataset !== "gmail") throw new Error("Sender mappings belong to Gmail");
+      snapshot.senderMappings = snapshot.senderMappings.filter((item) => item.address !== address.trim().toLowerCase());
     });
   },
 

@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "apple-video-invoice",
+    "from": "no_reply@email.apple.com",
+    "subject": "Your receipt from Apple",
+    "body": "Tax Invoice\n21 December 2026\nSequence: 4-100000001\nOrder ID: TESTVIDEO123\nDocument: 70000000001\nApple Account: demo.user@example.com\n\nYouTube\nPremium\nDemo Video Family (Monthly)\nSAC: 998433\nRenews 21 January 2027\n₹499.00\n\nBilling and Payment\nDemo Customer\n12 Example Road\nIndia\nSubtotal ₹422.88\nIGST charged at 18% ₹76.12\ndemo.pay@okexample ₹499.00\nYou can turn off renewal receipts.",
+    "receivedAt": "2026-12-21T12:00:00+05:30"
+  },
+  "expected": {
+    "amountPaise": 49900,
+    "direction": "DEBIT",
+    "type": "OTHER",
+    "source": "Apple receipt",
+    "counterparty": "YouTube",
+    "occurredAt": "2026-12-21T00:00:00+05:30",
+    "reference": "TESTVIDEO123",
+    "formatId": "apple-receipt"
+  }
+}

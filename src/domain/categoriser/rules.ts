@@ -61,6 +61,7 @@ const keywords = [
   builtin("cinema", "Entertainment"),
   builtin("movie", "Entertainment"),
   builtin("streaming", "Entertainment"),
+  builtin("youtube", "Entertainment"),
   builtin("pharmacy", "Health"),
   builtin("clinic", "Health"),
   builtin("hospital", "Health"),

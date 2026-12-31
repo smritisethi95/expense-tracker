@@ -1,0 +1,10 @@
+{
+  "email": {
+    "id": "apple-renewal-notice",
+    "from": "no_reply@email.apple.com",
+    "subject": "Your subscription renews soon",
+    "body": "Your Streaming Club subscription renews next month. No payment has been made.",
+    "receivedAt": "2026-11-03T12:00:00+05:30"
+  },
+  "expected": null
+}

@@ -1,0 +1,19 @@
+{
+  "email": {
+    "id": "apple-streaming-invoice",
+    "from": "no_reply@email.apple.com",
+    "subject": "Tax Invoice",
+    "body": "Tax Invoice\n03 November 2026\nOrder ID: TESTSTREAM42\nApple Account: sample@example.com\nStreaming Club\nMonthly subscription\n₹299.00\nBilling and Payment\nSubtotal\n₹253.39\nIGST charged at 18%\n₹45.61\nCard ending XX1234\n₹299.00",
+    "receivedAt": "2026-11-03T12:00:00+05:30"
+  },
+  "expected": {
+    "amountPaise": 29900,
+    "direction": "DEBIT",
+    "type": "OTHER",
+    "source": "Apple receipt",
+    "counterparty": "Streaming Club",
+    "occurredAt": "2026-11-03T00:00:00+05:30",
+    "reference": "TESTSTREAM42",
+    "formatId": "apple-receipt"
+  }
+}

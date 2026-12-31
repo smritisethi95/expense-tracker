@@ -1,10 +1,12 @@
-import { Platform, TurboModuleRegistry } from "react-native";
+import * as Application from "expo-application";
+import { Platform } from "react-native";
 
 const GMAIL_SCOPE = "https://www.googleapis.com/auth/gmail.readonly";
+const ANDROID_PACKAGE = "com.smriti.sethi95.paisalens";
 let configured = false;
 
 export function isGmailAvailable(): boolean {
-  return Platform.OS === "android" && TurboModuleRegistry.get("RNGoogleSignin") != null;
+  return Platform.OS === "android" && Application.applicationId === ANDROID_PACKAGE;
 }
 
 async function googleSignIn() {

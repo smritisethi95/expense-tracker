@@ -1,10 +1,10 @@
 # Progress
 
 ## Status
-- Day 6, last done P18, next P19 (awaiting prompt)
+- Day 6, last done P19, next P20 (awaiting prompt)
 
 ## Open issues
-- none
+- Verify Apple tax invoice import in a new APK using Settings → Rescan last 90 days, then Transactions → Gmail. Other real bank formats remain unsupported. Native verification of the latest Gmail sync changes remains open.
 
 ## Quota log
 | Date | Prompt | 5h % used | Weekly % left |
@@ -28,3 +28,4 @@
 | 2026-12-25 | B1-2 | 13% | 58% |
 | 2026-12-25 | P17 | 14% | 58% |
 | 2026-12-28 | P18 | 4% | 99% |
+| 2026-12-30 | P19 | 15% | 97% |

@@ -51,6 +51,11 @@ test("ignores a matching body from another sender", () => {
   expect(parseEmail({ ...debit, from: "offers@example.com" })).toBeNull();
 });
 
+test("a stale bank mapping does not hide an Apple tax invoice", () => {
+  const apple = fixtures.find(({ email }) => email.id === "apple-video-invoice")!.email;
+  expect(parseEmail(apple, [{ address: apple.from, format: "sahyadri" }])?.formatId).toBe("apple-receipt");
+});
+
 test.each(["31/02/2026 23:59 IST", "2026-02-28 24:00 IST", "2026-02-28 12:00 UTC"])(
   "rejects invalid transaction time %s",
   (date) => {

@@ -1,0 +1,10 @@
+{
+  "email": {
+    "id": "apple-zero-total",
+    "from": "no_reply@email.apple.com",
+    "subject": "Tax Invoice",
+    "body": "Tax Invoice\n04 November 2026\nOrder ID: TESTFREE42\nApple Account: sample@example.com\nStreaming Club\nBilling and Payment\nSubtotal ₹0.00\nCard ending XX1234 ₹0.00",
+    "receivedAt": "2026-11-04T12:00:00+05:30"
+  },
+  "expected": null
+}
